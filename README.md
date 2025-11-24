@@ -3,6 +3,7 @@
 # 📲 Download do App
 
 Você pode baixar a versão mais recente do nosso app diretamente do GitHub Releases.
+ou no (https://expo.dev/accounts/steveerickjr/projects/Comunidade_resolve/builds/754f8bac-7245-496a-97ec-a44c10288ab9)
 
 ## 🔗 Acesse a Release
 
